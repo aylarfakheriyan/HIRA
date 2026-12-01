@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/hira-header.png" alt="HIRA - A Night-time Survival Puzzle Adventure" width="100%">
+</p>
 # HIRA
 ### A Night-time Survival Puzzle Adventure
 
