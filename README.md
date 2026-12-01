@@ -10,8 +10,6 @@ HIRA is a puzzle-survival game inspired by the atmospheric horror of *Little Nig
 ## Project Background
 Developed as part of Global Game Jam 2021.
 
-Read more about the event: [Gamers Jam Out Virtually During GGJ 2021](https://www.uattech.com/gamers-jam-out-virtually-during-ggj-2021)
-
 ## Gameplay
 Players navigate a dark bedroom, solve environmental puzzles, move objects to reach higher places, and search for the components needed to repair the broken switch while avoiding mysterious spirits.
 
